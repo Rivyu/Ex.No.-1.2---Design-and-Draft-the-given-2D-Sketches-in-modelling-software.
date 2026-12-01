@@ -2,6 +2,7 @@
 
 ## AIM
  To sketch the given drawing with dimensions using fusion 360 tool.
+ ## DATE:19/09/2026
  
 ## REQUIREMENTS
  1. Autodesk fusion 360
@@ -38,7 +39,8 @@
  ## OUTPUT
 <img width="1491" height="786" alt="Screenshot 2026-12-01 211441" src="https://github.com/user-attachments/assets/5c2bc0b2-a18e-4c62-8c07-1d1761ac5d5f" />
 
-<img width="1026" height="723" alt="Screenshot 2026-12-01 205405" src="https://github.com/user-attachments/assets/988fc3b2-bac6-40e5-8400-b8f49e5c287d" />
+<img width="1012" height="712" alt="Screenshot 2026-12-01 211638" src="https://github.com/user-attachments/assets/ee489fa0-2c0f-48a3-b470-36404fe55a4d" />
+
 
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
